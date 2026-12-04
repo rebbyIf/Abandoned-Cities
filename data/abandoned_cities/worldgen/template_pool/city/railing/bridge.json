@@ -1,0 +1,15 @@
+{
+    "elements": [
+        {
+            "element": {
+                "element_type": "minecraft:single_pool_element",
+                "location": "abandoned_cities:city/railing/bridge",
+                "processors": "abandoned_cities:city/rot",
+                "projection": "rigid",
+                "override_liquid_settings": "ignore_waterlogging"
+            },
+            "weight": 1
+        }
+    ],
+    "fallback": "minecraft:empty"
+}

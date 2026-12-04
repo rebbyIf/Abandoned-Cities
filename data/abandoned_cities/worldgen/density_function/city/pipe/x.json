@@ -1,0 +1,13 @@
+{
+  "type": "largestructlib:interpolate",
+  "dx": 0,
+  "dy": 8,
+  "dz": 8,
+  "interpolation": "floor",
+  "input": {
+        "type": "noise",
+        "noise": "abandoned_cities:pipe_x",
+        "xz_scale": 1,
+        "y_scale": 1
+    }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:range_choice",
+  "input": "abandoned_cities:city/placement",
+  "min_inclusive": 0.2,
+  "max_exclusive": 1,
+  "when_in_range": "minecraft:overworld/depth",
+  "when_out_of_range": -1
+}

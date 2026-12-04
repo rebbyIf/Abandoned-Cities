@@ -1,0 +1,11 @@
+{
+    "biomes": "#abandoned_cities:is_city",
+    "step": "raw_generation",
+    "spawn_overrides": {},
+    "type": "largestructlib:multi",
+    "structures": [
+        "abandoned_cities:city/base",
+        "abandoned_cities:city/park",
+        "abandoned_cities:city/pipes"
+    ]
+}

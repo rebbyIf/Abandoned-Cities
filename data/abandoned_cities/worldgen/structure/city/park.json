@@ -1,0 +1,802 @@
+{
+    "biomes": "#abandoned_cities:is_city",
+    "spawn_overrides": {},
+    "step": "raw_generation",
+    "type": "largestructlib:density_based",
+    "factor": 3,
+    "min_y": 48,
+    "max_y": 256,
+    "density_function": "abandoned_cities:city/final",
+    "values": {
+        "-1": {
+            "type": "largestructlib:default",
+            "minimum": -10.0,
+            "maximum": -0.05
+        },
+        "0": {
+            "type": "largestructlib:default",
+            "minimum": -0.05,
+            "maximum": 0.2
+        },
+        "0p": {
+            "type": "largestructlib:multi_noise",
+            "minimum": -0.05,
+            "maximum": 0.2,
+            "frequencies": [
+                {
+                    "density_function": "abandoned_cities:city/parks",
+                    "minimum": 0.0,
+                    "maximum": 10.0
+                }
+            ]
+        },
+        "i": {
+            "type": "largestructlib:multi_noise",
+            "minimum": -10.0,
+            "maximum": 10.0,
+            "frequencies": [
+                {
+                    "density_function": "abandoned_cities:city/parks",
+                    "minimum": -10.0,
+                    "maximum": 0.0
+                }
+            ]
+        },
+        "*": {
+            "type": "largestructlib:default",
+            "minimum": -10.0,
+            "maximum": 10.0
+        }
+    },
+    "structures": [
+        {
+            "type": "largestructlib:default",
+            "name": "L",
+            "elements": "minecraft:empty",
+            "rarity": 0.6,
+            "bounding_size": [5,2,5],
+            "size": [3,2,3],
+            "location": [1,0,1],
+            "grid": [
+                "*", "0", "0", "0", "*",
+                "0", "0", "0", "0", "0",
+                "0", "0", "0", "0", "0",
+                "0", "0", "0", "0", "0",
+                "*", "0", "0", "0", "*",
+
+                "*", "*", "*", "*", "*",
+                "*", "-1","-1","-1", "*",
+                "*", "-1","-1","-1", "*",
+                "*", "-1","-1","-1", "*",
+                "*", "*", "*", "*", "*"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "name": "L",
+            "elements": "minecraft:empty",
+            "rarity": 0.6,
+            "bounding_size": [5,2,5],
+            "size": [3,2,3],
+            "location": [1,0,1],
+            "y_offset": 1,
+            "grid": [
+                "*", "0", "0", "0", "*",
+                "0", "0", "0", "0", "0",
+                "0", "0", "0", "0", "0",
+                "0", "0", "0", "0", "0",
+                "*", "0", "0", "0", "*",
+
+                "*", "*", "*", "*", "*",
+                "*", "-1","-1","-1", "*",
+                "*", "-1","-1","-1", "*",
+                "*", "-1","-1","-1", "*",
+                "*", "*", "*", "*", "*"
+            ]
+        },
+
+
+        {
+            "type": "largestructlib:default",
+            "elements": "minecraft:empty",
+            "bounding_size": [2,2,1],
+            "size": [1,2,1],
+            "location": [1,0,0],
+            "rarity": 0.1,
+            "grid": [
+                "-1", 
+                "0",
+
+                "*", 
+                "-1"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "minecraft:empty",
+            "bounding_size": [2,2,1],
+            "size": [1,2,1],
+            "location": [0,0,0],
+            "rotation": "180",
+            "rarity": 0.1,
+            "grid": [
+                "0",
+                "-1", 
+                
+                "-1", 
+                "*"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "minecraft:empty",
+            "bounding_size": [1,2,2],
+            "size": [1,2,1],
+            "location": [0,0,1],
+            "rotation": "clockwise_90",
+            "rarity": 0.1,
+            "grid": [
+                "-1", "0",
+                
+                "*", "-1"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "minecraft:empty",
+            "bounding_size": [1,2,2],
+            "size": [1,2,1],
+            "location": [0,0,0],
+            "rotation": "counterclockwise_90",
+            "rarity": 0.1,
+            "grid": [
+                "0", "-1", 
+                
+                "-1", "*"
+            ]
+        },
+
+        {
+            "type": "largestructlib:default",
+            "elements": "minecraft:empty",
+            "bounding_size": [2,2,1],
+            "size": [1,2,1],
+            "location": [1,0,0],
+            "rarity": 0.1,
+            "y_offset": 1,
+            "grid": [
+                "-1", 
+                "0",
+
+                "*", 
+                "-1"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "minecraft:empty",
+            "bounding_size": [2,2,1],
+            "size": [1,2,1],
+            "location": [0,0,0],
+            "rotation": "180",
+            "rarity": 0.1,
+            "y_offset": 1,
+            "grid": [
+                "0",
+                "-1", 
+                
+                "-1", 
+                "*"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "minecraft:empty",
+            "bounding_size": [1,2,2],
+            "size": [1,2,1],
+            "location": [0,0,1],
+            "rotation": "clockwise_90",
+            "rarity": 0.1,
+            "y_offset": 1,
+            "grid": [
+                "-1", "0",
+                
+                "*", "-1"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "minecraft:empty",
+            "bounding_size": [1,2,2],
+            "size": [1,2,1],
+            "location": [0,0,0],
+            "rotation": "counterclockwise_90",
+            "rarity": 0.1,
+            "y_offset": 1,
+            "grid": [
+                "0", "-1", 
+                
+                "-1", "*"
+            ]
+        },
+
+        
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/indent",
+            "bounding_size": [3,2,3],
+            "size": [1,1,1],
+            "location": [1,0,1],
+            "grid": [
+                "*", "-1", "*",
+                "-1", "0p", "-1",
+                "*", "0p", "*",
+
+                "*", "*", "*",
+                "*", "-1", "*",
+                "*", "*", "*"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/indent_base",
+            "bounding_size": [3,2,3],
+            "size": [1,1,1],
+            "location": [2,0,1],
+            "grid": [
+                "*", "*", "*",
+                "-1", "0p", "-1",
+                "0p", "0p", "0p",
+
+                "*", "*", "*",
+                "*", "*", "*",
+                "*", "-1", "*"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/indent",
+            "bounding_size": [3,2,3],
+            "size": [1,1,1],
+            "location": [1,0,1],
+            "rotation": "counterclockwise_90",
+            "grid": [
+                "*", "-1", "*",
+                "0p", "0p", "-1",
+                "*", "-1", "*",
+
+                "*", "*", "*",
+                "*", "-1", "*",
+                "*", "*", "*"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/indent_base",
+            "bounding_size": [3,2,3],
+            "size": [1,1,1],
+            "location": [1,0,0],
+            "rotation": "counterclockwise_90",
+            "grid": [
+                "0p", "-1", "*",
+                "0p", "0p", "*",
+                "0p", "-1", "*",
+
+                "*", "*", "*",
+                "-1", "*", "*",
+                "*", "*", "*"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/indent",
+            "bounding_size": [3,2,3],
+            "size": [1,1,1],
+            "location": [1,0,1],
+            "rotation": "180",
+            "grid": [
+                "*", "0p", "*",
+                "-1", "0p", "-1",
+                "*", "-1", "*",
+                
+                "*", "*", "*",
+                "*", "-1", "*",
+                "*", "*", "*"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/indent_base",
+            "bounding_size": [3,2,3],
+            "size": [1,1,1],
+            "location": [0,0,1],
+            "rotation": "180",
+            "grid": [
+                "0p", "0p", "0p",
+                "-1", "0p", "-1",
+                "*", "*", "*",
+                
+                "*", "-1", "*",
+                "*", "*", "*",
+                "*", "*", "*"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/indent",
+            "bounding_size": [3,2,3],
+            "size": [1,1,1],
+            "location": [1,0,1],
+            "rotation": "clockwise_90",
+            "grid": [
+                "*", "-1", "*",
+                "-1", "0p", "0p",
+                "*", "-1", "*",
+                
+                "*", "*", "*",
+                "*", "-1", "*",
+                "*", "*", "*"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/indent",
+            "bounding_size": [3,2,3],
+            "size": [1,1,1],
+            "location": [1,0,2],
+            "rotation": "clockwise_90",
+            "grid": [
+                "*", "-1", "0p",
+                "*", "0p", "0p",
+                "*", "-1", "0p",
+                
+                "*", "*", "*",
+                "*", "*", "-1",
+                "*", "*", "*"
+            ]
+        },
+
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/bridge",
+            "bounding_size": [1,2,3],
+            "size": [1,1,1],
+            "location": [0,0,1],
+            "grid": [
+                "-1", "0p", "-1",
+
+                "*", "-1", "*"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/bridge",
+            "bounding_size": [3,2,1],
+            "size": [1,1,1],
+            "location": [1,0,0],
+            "rotation": "counterclockwise_90",
+            "grid": [
+                "-1", 
+                "0p", 
+                "-1",
+
+                "*", 
+                "-1", 
+                "*"
+            ]
+        },
+
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/indent",
+            "bounding_size": [3,2,3],
+            "size": [1,1,1],
+            "location": [1,0,1],
+            "grid": [
+                "*", "i", "*",
+                "i", "0p", "i",
+                "*", "0p", "*",
+
+                "*", "*", "*",
+                "*", "-1", "*",
+                "*", "*", "*"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/indent_base",
+            "bounding_size": [3,2,3],
+            "size": [1,1,1],
+            "location": [2,0,1],
+            "grid": [
+                "*", "*", "*",
+                "i", "0p", "i",
+                "0p", "0p", "0p",
+
+                "*", "*", "*",
+                "*", "*", "*",
+                "*", "-1", "*"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/indent",
+            "bounding_size": [3,2,3],
+            "size": [1,1,1],
+            "location": [1,0,1],
+            "rotation": "counterclockwise_90",
+            "grid": [
+                "*", "i", "*",
+                "0p", "0p", "i",
+                "*", "i", "*",
+
+                "*", "*", "*",
+                "*", "-1", "*",
+                "*", "*", "*"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/indent_base",
+            "bounding_size": [3,2,3],
+            "size": [1,1,1],
+            "location": [1,0,0],
+            "rotation": "counterclockwise_90",
+            "grid": [
+                "0p", "i", "*",
+                "0p", "0p", "*",
+                "0p", "i", "*",
+
+                "*", "*", "*",
+                "-1", "*", "*",
+                "*", "*", "*"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/indent",
+            "bounding_size": [3,2,3],
+            "size": [1,1,1],
+            "location": [1,0,1],
+            "rotation": "180",
+            "grid": [
+                "*", "0p", "*",
+                "i", "0p", "i",
+                "*", "i", "*",
+                
+                "*", "*", "*",
+                "*", "-1", "*",
+                "*", "*", "*"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/indent_base",
+            "bounding_size": [3,2,3],
+            "size": [1,1,1],
+            "location": [0,0,1],
+            "rotation": "180",
+            "grid": [
+                "0p", "0p", "0p",
+                "i", "0p", "i",
+                "*", "*", "*",
+                
+                "*", "-1", "*",
+                "*", "*", "*",
+                "*", "*", "*"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/indent",
+            "bounding_size": [3,2,3],
+            "size": [1,1,1],
+            "location": [1,0,1],
+            "rotation": "clockwise_90",
+            "grid": [
+                "*", "i", "*",
+                "i", "0p", "0p",
+                "*", "i", "*",
+                
+                "*", "*", "*",
+                "*", "-1", "*",
+                "*", "*", "*"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/indent",
+            "bounding_size": [3,2,3],
+            "size": [1,1,1],
+            "location": [1,0,2],
+            "rotation": "clockwise_90",
+            "grid": [
+                "*", "i", "0p",
+                "*", "0p", "0p",
+                "*", "i", "0p",
+                
+                "*", "*", "*",
+                "*", "*", "-1",
+                "*", "*", "*"
+            ]
+        },
+
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/bridge",
+            "bounding_size": [1,2,3],
+            "size": [1,1,1],
+            "location": [0,0,1],
+            "grid": [
+                "i", "0p", "i",
+
+                "*", "-1", "*"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/bridge",
+            "bounding_size": [3,2,1],
+            "size": [1,1,1],
+            "location": [1,0,0],
+            "rotation": "counterclockwise_90",
+            "grid": [
+                "i", 
+                "0p", 
+                "i",
+
+                "*", 
+                "-1", 
+                "*"
+            ]
+        },
+
+
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/-x-z",
+            "bounding_size": [2,2,2],
+            "size": [1,1,1],
+            "location": [1,0,1],
+            "grid": [
+                "*", "-1",
+                "-1", "0p",
+
+                "*", "*",
+                "*", "-1"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/-x-z",
+            "bounding_size": [2,2,2],
+            "size": [1,1,1],
+            "location": [1,0,0],
+            "rotation": "counterclockwise_90",
+            "grid": [
+                "-1", "*",
+                "0p", "-1",
+
+                "*", "*",
+                "-1", "*"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/-x-z",
+            "bounding_size": [2,2,2],
+            "size": [1,1,1],
+            "location": [0,0,0],
+            "rotation": "180",
+            "grid": [
+                "0p", "-1",
+                "-1", "*",
+
+                "-1", "*",
+                "*", "*"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/-x-z",
+            "bounding_size": [2,2,2],
+            "size": [1,1,1],
+            "location": [0,0,1],
+            "rotation": "clockwise_90",
+            "grid": [
+                "-1", "0p",
+                "*", "-1",
+
+                "*", "-1",
+                "*", "*"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/-x",
+            "bounding_size": [2,2,1],
+            "size": [1,1,1],
+            "location": [1,0,0],
+            "grid": [
+                "-1", 
+                "0p",
+
+                "*", 
+                "-1"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/-x",
+            "bounding_size": [2,2,1],
+            "size": [1,1,1],
+            "location": [0,0,0],
+            "rotation": "180",
+            "grid": [
+                "0p",
+                "-1", 
+                
+                "-1", 
+                "*"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/-x",
+            "bounding_size": [1,2,2],
+            "size": [1,1,1],
+            "location": [0,0,1],
+            "rotation": "clockwise_90",
+            "grid": [
+                "-1", "0p",
+                
+                "*", "-1"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/-x",
+            "bounding_size": [1,2,2],
+            "size": [1,1,1],
+            "location": [0,0,0],
+            "rotation": "counterclockwise_90",
+            "grid": [
+                "0p", "-1", 
+                
+                "-1", "*"
+            ]
+        },
+
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/-x-z",
+            "bounding_size": [2,2,2],
+            "size": [1,1,1],
+            "location": [1,0,1],
+            "grid": [
+                "*", "i",
+                "i", "0p",
+
+                "*", "*",
+                "*", "-1"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/-x-z",
+            "bounding_size": [2,2,2],
+            "size": [1,1,1],
+            "location": [1,0,0],
+            "rotation": "counterclockwise_90",
+            "grid": [
+                "i", "*",
+                "0p", "i",
+
+                "*", "*",
+                "-1", "*"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/-x-z",
+            "bounding_size": [2,2,2],
+            "size": [1,1,1],
+            "location": [0,0,0],
+            "rotation": "180",
+            "grid": [
+                "0p", "i",
+                "i", "*",
+
+                "-1", "*",
+                "*", "*"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/-x-z",
+            "bounding_size": [2,2,2],
+            "size": [1,1,1],
+            "location": [0,0,1],
+            "rotation": "clockwise_90",
+            "grid": [
+                "i", "0p",
+                "*", "i",
+
+                "*", "-1",
+                "*", "*"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/-x",
+            "bounding_size": [2,2,1],
+            "size": [1,1,1],
+            "location": [1,0,0],
+            "grid": [
+                "i", 
+                "0p",
+
+                "*", 
+                "-1"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/-x",
+            "bounding_size": [2,2,1],
+            "size": [1,1,1],
+            "location": [0,0,0],
+            "rotation": "180",
+            "grid": [
+                "0p",
+                "i", 
+                
+                "-1", 
+                "*"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/-x",
+            "bounding_size": [1,2,2],
+            "size": [1,1,1],
+            "location": [0,0,1],
+            "rotation": "counterclockwise_90",
+            "grid": [
+                "i", "0p",
+                
+                "*", "-1"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/-x",
+            "bounding_size": [1,2,2],
+            "size": [1,1,1],
+            "location": [0,0,0],
+            "rotation": "clockwise_90",
+            "grid": [
+                "0p", "i", 
+                
+                "-1", "*"
+            ]
+        },
+
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/park/default",
+            "bounding_size": [1,2,1],
+            "size": [1,1,1],
+            "location": [0,0,0],
+            "grid": [
+                "0p", 
+                
+                "-1"
+            ]
+        }
+
+
+        
+    ]
+
+}

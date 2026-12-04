@@ -1,0 +1,149 @@
+{
+    "biomes": "#abandoned_cities:is_city",
+    "spawn_overrides": {},
+    "step": "raw_generation",
+    "type": "largestructlib:density_based",
+    "factor": 3,
+    "min_y": 48,
+    "max_y": 256,
+    "density_function": "abandoned_cities:city/final",
+    "values": {
+        "-1": {
+            "type": "largestructlib:default",
+            "minimum": -10.0,
+            "maximum": -0.05
+        },
+        "0x": {
+            "type": "largestructlib:multi_noise",
+            "minimum": -0.05,
+            "maximum": 0.2,
+            "frequencies": [
+                {
+                    "density_function": "abandoned_cities:city/pipe/x",
+                    "minimum": 0.5,
+                    "maximum": 10.0
+                }
+            ]
+        },
+        "0z": {
+            "type": "largestructlib:multi_noise",
+            "minimum": -0.05,
+            "maximum": 0.2,
+            "frequencies": [
+                {
+                    "density_function": "abandoned_cities:city/pipe/z",
+                    "minimum": 0.5,
+                    "maximum": 10.0
+                }
+            ]
+        },
+        "0xz": {
+            "type": "largestructlib:multi_noise",
+            "minimum": -0.05,
+            "maximum": 0.2,
+            "frequencies": [
+                {
+                    "density_function": "abandoned_cities:city/pipe/x",
+                    "minimum": 0.5,
+                    "maximum": 10.0
+                },
+                {
+                    "density_function": "abandoned_cities:city/pipe/z",
+                    "minimum": 0.5,
+                    "maximum": 10.0
+                }
+            ]
+        },
+        "*": {
+            "type": "largestructlib:default",
+            "minimum": -10.0,
+            "maximum": 10.0
+        }
+    },
+    "structures": [
+
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/pipes/end",
+            "bounding_size": [2,1,1],
+            "size": [1,1,1],
+            "location": [1,0,0],
+            "rotation": "180",
+            "grid": [
+                "0x",
+                "-1"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/pipes/end",
+            "bounding_size": [1,1,2],
+            "size": [1,1,1],
+            "location": [0,0,0],
+            "rotation": "clockwise_90",
+            "grid": [
+                
+                "-1", "0x"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/pipes/end",
+            "bounding_size": [2,1,1],
+            "size": [1,1,1],
+            "location": [0,0,0],
+            
+            "grid": [
+                
+                "-1",
+                "0x"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/pipes/end",
+            "bounding_size": [2,1,1],
+            "size": [1,1,1],
+            "location": [0,0,1],
+            "rotation": "counterclockwise_90",
+            "grid": [
+                "0x", "-1"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/pipes/intersection",
+            "bounding_size": [1,1,1],
+            "size": [1,1,1],
+            "location": [0,0,0],
+            "grid": [
+                "0xz"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/pipes/pipe",
+            "bounding_size": [1,1,1],
+            "size": [1,1,1],
+            "location": [0,0,0],
+            "grid": [
+                "0x"
+            ]
+        },
+        {
+            "type": "largestructlib:default",
+            "elements": "abandoned_cities:city/pipes/pipe",
+            "bounding_size": [1,1,1],
+            "size": [1,1,1],
+            "location": [0,0,0],
+            "rotation": "counterclockwise_90",
+            "grid": [
+                "0z"
+            ]
+        }
+
+
+        
+    ]
+
+}

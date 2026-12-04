@@ -1,0 +1,15 @@
+{
+    "elements": [
+        {
+            "element": {
+                "element_type": "minecraft:single_pool_element",
+                "location": "abandoned_cities:city/park/bridge",
+                "processors": "minecraft:empty",
+                "projection": "rigid",
+                "override_liquid_settings": "ignore_waterlogging"
+            },
+            "weight": 1
+        }
+    ],
+    "fallback": "minecraft:empty"
+}

@@ -1,0 +1,8 @@
+{
+  "type": "largestructlib:interpolate",
+  "dx": 8,
+  "dy": 8,
+  "dz": 8,
+  "interpolation": "floor",
+  "input": "abandoned_cities:city/base"
+}
